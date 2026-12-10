@@ -1,0 +1,68 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #263b80;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    margin-top: 25px;
+}
+
+input {
+    display: block;
+    margin: 20px 0;
+    padding: 12px;
+    width: 90%;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #263b80;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4059b5;
+}
+
+.skill {
+    display: inline-block;
+    background: #dce9ff;
+    color: #263b80;
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.job-card {
+    background: #f5f7fb;
+    padding: 18px;
+    margin: 15px 0;
+    border-left: 5px solid #263b80;
+    border-radius: 7px;
+}
+
+a {
+    color: #263b80;
+}

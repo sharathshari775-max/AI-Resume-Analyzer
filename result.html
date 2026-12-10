@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analysis Result</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Resume Analysis Result</h1>
+
+    <h2>Your Skills</h2>
+
+    {% if skills %}
+        {% for skill in skills %}
+            <span class="skill">{{ skill }}</span>
+        {% endfor %}
+    {% else %}
+        <p>No matching skills found.</p>
+    {% endif %}
+
+    <h2>Recommended Jobs</h2>
+
+    {% for job in jobs %}
+
+    <div class="job-card">
+
+        <h3>{{ job.title }}</h3>
+
+        <p>Company: {{ job.company }}</p>
+
+        <h3>Match: {{ job.percentage }}%</h3>
+
+        <p>Matched Skills: {{ job.matched | join(', ') }}</p>
+
+        <p>Missing Skills: {{ job.missing | join(', ') }}</p>
+
+    </div>
+
+    {% endfor %}
+
+    <a href="/">Upload Another Resume</a>
+
+</div>
+
+</body>
+</html>
